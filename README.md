@@ -7,7 +7,7 @@
 - **script.js** - JavaScript for interactivity
 - **README.md** - Project documentation
 
-## เรียนรู ้
+## เรียนรู้
 
 - Tools setup (VS Code, Node.js, Git)
 - HTML5 structure
@@ -31,3 +31,5 @@
 
 - Week 2: HTML5 Semantic & Forms
 - Week 3: CSS Flexbox Layouts
+
+---
